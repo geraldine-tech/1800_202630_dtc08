@@ -10,7 +10,7 @@ class SiteNavbar extends HTMLElement {
                 <div class="container">
 
                     <a class="navbar-brand fw-bold text-white" href="index.html">
-                        <img src="public/images/healthy-eating-logo-transparent.png"
+                        <img src="/images/healthy-eating-logo-transparent.png"
                              height="55"
                              alt="AffordableEats logo"
                              class="me-2">

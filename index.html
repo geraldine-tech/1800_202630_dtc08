@@ -1,60 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AffordableEats | Eat Well for Less</title>
-  </head>
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AffordableEats | Eat Well for Less</title>
 </head>
-  <body style="background-color: #f6f3e9">
-    <site-navbar></site-navbar>
 
-    <main>
-      <!-- Hero Section -->
-      <section class="text-center py-5" style="background-color: #a8c686">
-        <div class="container py-5">
-          <span class="badge mb-3 text-white" style="background-color: #183d2b">
-            Healthy eating made affordable
-          </span>
+<body style="background-color: #f6f3e9">
 
-          <h1 class="display-4 fw-bold" style="color: #183d2b">
-            Eat Well. Spend Less.
-          </h1>
+  <site-navbar></site-navbar>
 
-          <p class="lead mx-auto" style="max-width: 650px">
-            Discover affordable, nutritious meals that fit your budget and
-            support your healthy lifestyle.
-          </p>
+  <main>
 
     <!-- Hero Section -->
-    <section class="text-center py-5" style="background-color: #A8C686;">
+    <section class="text-center py-5" style="background-color: #a8c686">
       <div class="container py-5">
 
-        <span class="badge mb-3 text-white" style="background-color: #183D2B;">
+        <span class="badge mb-3 text-white" style="background-color: #183d2b">
           Healthy eating made affordable
         </span>
 
-        <h1 class="display-4 fw-bold" style="color: #183D2B;">
+        <h1 class="display-4 fw-bold" style="color: #183d2b">
           Eat Well. Spend Less.
         </h1>
 
-        <p class="lead mx-auto" style="max-width: 650px;">
-          Discover affordable meals, explore nutritional information,
-          and keep track of your favourite meals in one place.
+        <p class="lead mx-auto" style="max-width: 650px">
+          Discover affordable, nutritious meals that fit your budget and
+          support your healthy lifestyle.
         </p>
 
         <div class="mt-4">
           <a href="login.html" class="btn btn-lg me-2 text-white d-none" id="loginPrompt"
-            style="background-color: #183D2B; border-color: #183D2B;">
+            style="background-color: #183d2b; border-color: #183d2b">
             Get Started
           </a>
 
-          <a href="main.html" class="btn btn-outline-success btn-lg" style="color: #183D2B; border-color: #183D2B;">
+          <a href="main.html" class="btn btn-outline-success btn-lg" style="color: #183d2b; border-color: #183d2b">
             Explore Meals
           </a>
         </div>
@@ -62,138 +44,89 @@
       </div>
     </section>
 
+
     <!-- Features Section -->
     <section class="container py-5">
 
-      <h2 class="text-center fw-bold mb-4" style="color: #183D2B;">
-        What You Can Do with AffordableEats
+      <h2 class="text-center fw-bold mb-2" style="color: #183d2b">
+        How AffordableEats Helps You
       </h2>
 
-      <div class="row g-4">
+      <p class="text-center text-secondary mb-5">
+        Making healthy eating easier, one meal at a time.
+      </p>
 
-        <div class="col-md-4">
-          <div class="card border-0 shadow-sm text-center p-4 h-100">
-            <i class="bi bi-wallet2 fs-1" style="color: #183D2B;"></i>
+      <div class="row g-4 justify-content-center">
 
-            <h4 class="mt-3 fw-bold">Compare Meal Costs</h4>
+        <!-- Compare Meal Costs -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm text-center p-4 h-100"
+            style="background-color: #ffffff; border-radius: 15px;">
+
+            <i class="bi bi-wallet2 fs-1 mb-3" style="color: #183d2b"></i>
+
+            <h4 class="fw-bold mb-3" style="color: #183d2b">
+              Compare Meal Costs
+            </h4>
 
             <p class="text-secondary mb-0">
               Explore meals and compare their estimated costs
               with your daily food budget.
             </p>
-          <div class="mt-4">
-            <a
-              href="login.html"
-              class="btn btn-lg me-2 text-white d-none"
-              id="loginPrompt"
-              style="background-color: #183d2b; border-color: #183d2b"
-            >
-              Create Account
-            </a>
 
-            <a
-              href="main.html"
-              class="btn btn-outline-success btn-lg"
-              style="
-                --bs-btn-color: #183d2b;
-                --bs-btn-bg: #fff;
-                --bs-btn-border-color: #183d2b;
-                --bs-btn-hover-color: #fff;
-                --bs-btn-hover-bg: #183d2b;
-                --bs-btn-hover-border-color: #183d2b;
-                --bs-btn-active-color: #fff;
-                --bs-btn-active-bg: #12301f;
-                --bs-btn-active-border-color: #12301f;
-              "
-            >
-              <b>Get Started</b>
-            </a>
           </div>
         </div>
-      </section>
 
-      <!-- Features Section -->
-      <section class="container py-5">
-        <h2 class="text-center fw-bold mb-4" style="color: #183d2b">
-          How AffordableEats Helps You
-        </h2>
+        <!-- Explore Nutrition -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm text-center p-4 h-100"
+            style="background-color: #ffffff; border-radius: 15px;">
 
-            <h4 class="mt-3 fw-bold">Explore Nutrition</h4>
+            <i class="bi bi-heart-pulse fs-1 mb-3" style="color: #183d2b"></i>
+
+            <h4 class="fw-bold mb-3" style="color: #183d2b">
+              Explore Nutrition
+            </h4>
 
             <p class="text-secondary mb-0">
               View meal details, including calories, protein
               and ingredients, to support informed food choices.
             </p>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm text-center p-4 h-100">
-              <i class="bi bi-wallet2 fs-1" style="color: #183d2b"></i>
 
-              <h4 class="mt-3 fw-bold">Budget Friendly</h4>
-
-              <p class="text-secondary mb-0">
-                Find meals that fit your daily food budget.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm text-center p-4 h-100">
-              <i class="bi bi-heart-pulse fs-1" style="color: #183d2b"></i>
-
-              <h4 class="mt-3 fw-bold">Healthy Choices</h4>
-
-              <p class="text-secondary mb-0">
-                Explore meals with useful nutritional information.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm text-center p-4 h-100">
-              <i class="bi bi-calendar-check fs-1" style="color: #183d2b"></i>
-
-              <h4 class="mt-3 fw-bold">Meal Planning</h4>
-
-              <p class="text-secondary mb-0">
-                Make it easier to plan meals and manage spending.
-              </p>
-            </div>
           </div>
         </div>
-      </section>
-    </main>
 
-        <div class="col-md-4">
-          <div class="card border-0 shadow-sm text-center p-4 h-100">
-            <i class="bi bi-bookmark-heart fs-1" style="color: #183D2B;"></i>
+        <!-- Save and Add Meals -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm text-center p-4 h-100"
+            style="background-color: #ffffff; border-radius: 15px;">
 
-            <h4 class="mt-3 fw-bold">Save and Add Meals</h4>
+            <i class="bi bi-bookmark-heart fs-1 mb-3" style="color: #183d2b"></i>
+
+            <h4 class="fw-bold mb-3" style="color: #183d2b">
+              Save and Add Meals
+            </h4>
 
             <p class="text-secondary mb-0">
               Save your favourite meals and add your own meals
-              to your private collection.
+              to your personal collection.
             </p>
+
           </div>
         </div>
 
       </div>
     </section>
 
+
   </main>
 
   <site-footer></site-footer>
 
+  <!-- JavaScript -->
   <script type="module" src="/src/app.js"></script>
   <script type="module" src="/src/index.js"></script>
 
 </body>
 
-</html>
-    <site-footer></site-footer>
-
-    <!-- JavaScript -->
-    <script type="module" src="/src/app.js"></script>
-    <script type="module" src="/src/index.js"></script>
-  </body>
 </html>
