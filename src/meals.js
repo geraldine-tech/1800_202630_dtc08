@@ -174,7 +174,8 @@ export async function loadMeals(user) {
 
             // Open the meal details page when the card is clicked.
             card.addEventListener("click", () => {
-                window.location.href = "learn.html?mealId=" + encodeURIComponent(mealId);
+                window.location.href =
+                    "learn.html?mealId=" + encodeURIComponent(mealId);
             });
 
             // Create and add the meal picture if one exists.
@@ -250,6 +251,27 @@ export async function loadMeals(user) {
 
             cardBody.appendChild(tags);
 
+            // Create a visible button to open the meal details page.
+            const viewButton = createText(
+                "button",
+                "btn btn-success w-100 mt-3",
+                "View Meal Details"
+            );
+
+            viewButton.type = "button";
+
+            // Open the selected meal's details when the button is clicked.
+            viewButton.addEventListener("click", (event) => {
+                // Prevent the card click event from running as well.
+                event.stopPropagation();
+
+                window.location.href =
+                    "learn.html?mealId=" + encodeURIComponent(mealId);
+            });
+
+            // Add the View Meal Details button to the card.
+            cardBody.appendChild(viewButton);
+
             // Create a container for the favourite button.
             const favoriteContainer = document.createElement("div");
 
@@ -261,6 +283,7 @@ export async function loadMeals(user) {
                 createFavoriteButton(user, mealId, favorites)
             );
 
+            // Add the favourite button and meal information to the card.
             cardBody.appendChild(favoriteContainer);
             card.appendChild(cardBody);
             column.appendChild(card);
